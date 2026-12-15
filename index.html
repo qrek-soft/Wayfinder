@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <script type="text/javascript"></script>
 	<link rel="stylesheet" href="styles.css">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,9 +10,9 @@
         {"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.js"}}
     </script>
 </head>
-<body>
-	<h1>ACCESS CREATIVE COLLEGE MAP</h1>
-    <div id="map" style="height: 750px"></div>
+<body style="background-color: black;">
+    <h1 style="font-family: 'Courier New', Courier, monospace; color: white;">ACCESS CREATIVE COLLEGE MAP</h1>
+    <div id="map" style="height: 100%"></div>
     <script type="module">
         import {LeafletMap, TileLayer} from 'leaflet';
         const map = new LeafletMap('map').setView([51.45633526931603, -2.593211648440519], 14);
