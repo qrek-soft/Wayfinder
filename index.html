@@ -12,14 +12,94 @@
 </head>
 <body style="background-color: black;">
     <h1 style="font-family: 'Courier New', Courier, monospace; color: white;">ACCESS CREATIVE COLLEGE MAP</h1>
+
+    <div class="dropdown">
+    <button class="dropbtn">Restaurants</button>
+        <div class="dropdown-content">
+            <button id="Restaurants-1">富华面 FuHua Takeaway Noodle Bar</button>
+            <button id="Restaurants-2">Sweetheart Bakery</button>
+            <button id="Restaurants-3">美味餐厅 MeiMei Restaurant</button>
+            <button id="Restaurants-4">Café Amore</button>
+            <button id="Restaurants-5">Popeyes Louisiana Chicken</button>
+            <button id="Restaurants-6">Subway</button>
+        </div>
+    </div>
+
+    <div class="dropdown">
+    <button class="dropbtn">Shops</button>
+        <div class="dropdown-content">
+            <button id="shop-1"></button>
+            <button id="shop-2"></button>
+            <button id="shop-3"></button>
+            <button id="shop-4"></button>
+            <button id="shop-5"></button>
+            <button id="shop-6"></button>
+        </div>
+    </div>
+
     <div id="map" style="height: 100%"></div>
     <script type="module">
-        import {LeafletMap, TileLayer} from 'leaflet';
-        const map = new LeafletMap('map').setView([51.45633526931603, -2.593211648440519], 14);
+        import {LeafletMap, TileLayer, Marker} from 'leaflet';
+        const map = new LeafletMap('map').setView([51.45638945046293, -2.593209439620236], 14);
         new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
             maxZoom: 19,
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
         }).addTo(map);
+// ---------------------------------------------------------------------------------------------------------- Restaurants
+    document.getElementById('Restaurants-1').addEventListener('click', () => {
+      new Marker([51.45649480410024, -2.5930740207194214])
+        .addTo(map)
+        .bindPopup('富华面 FuHua Takeaway Noodle Bar')
+        .openPopup();
+        map.flyTo([51.45649480410024, -2.5930740207194214], 19)
+
+    });
+
+    document.getElementById('Restaurants-2').addEventListener('click', () => {
+      new Marker([51.45649304789636, -2.592672811754076])
+        .addTo(map)
+        .bindPopup('Sweetheart Bakery')
+        .openPopup();
+        map.flyTo([51.45649304789636, -2.592672811754076], 19)
+
+    });
+
+    document.getElementById('Restaurants-3').addEventListener('click', () => {
+      new Marker([51.45644406998815, -2.5925962524556265])
+        .addTo(map)
+        .bindPopup('美味餐厅 MeiMei Restaurant')
+        .openPopup();
+        
+        map.flyTo([51.45644406998815, -2.5925962524556265], 19)
+
+    });
+    document.getElementById('Restaurants-4').addEventListener('click', () => {
+      new Marker([51.45679285215499, -2.5920283968919837])
+        .addTo(map)
+        .bindPopup('Café Amore')
+        .openPopup();
+        map.flyTo([51.45679285215499, -2.5920283968919837], 19)
+
+    });
+
+    document.getElementById('Restaurants-5').addEventListener('click', () => {
+      new Marker([51.457201415519144, -2.591677375467079])
+        .addTo(map)
+        .bindPopup('Popeyes Louisiana Chicken')
+        .openPopup();
+        map.flyTo([51.457201415519144, -2.591677375467079], 19)
+    });
+
+    document.getElementById('Restaurants-6').addEventListener('click', () => {
+      new Marker([51.456577277404094, -2.5912940970280376])
+        .addTo(map)
+        .bindPopup('Subway')
+        .openPopup();
+        map.flyTo([51.456577277404094, -2.5912940970280376], 19)
+
+    });
+// -----------------------------------------------------------------------------------------------------------------
+
     </script>
 </body>
 </html>
