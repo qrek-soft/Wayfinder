@@ -13,6 +13,8 @@
 <body style="background-color: black;">
     <h1 style="font-family: 'Courier New', Courier, monospace; color: white;">ACCESS CREATIVE COLLEGE MAP</h1>
 
+    <button class="setView" id="home">Home</button>
+
     <div class="dropdown">
     <button class="dropbtn">Restaurants</button>
         <div class="dropdown-content">
@@ -155,6 +157,13 @@
 
     });
 // -----------------------------------------------------------------------------------------------------------------
+    document.getElementById('home').addEventListener('click', () => {
+      new Marker([51.45638945046293, -2.593209439620236])
+        .addTo(map)
+        .bindPopup('Access Creative college')
+        .openPopup();
+        map.flyTo([51.45638945046293, -2.593209439620236], 19)
+    });
     </script>
 </body>
 </html>
