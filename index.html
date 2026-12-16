@@ -28,12 +28,12 @@
     <div class="dropdown">
     <button class="dropbtn">Shops</button>
         <div class="dropdown-content">
-            <button id="shop-1"></button>
-            <button id="shop-2"></button>
-            <button id="shop-3"></button>
-            <button id="shop-4"></button>
-            <button id="shop-5"></button>
-            <button id="shop-6"></button>
+            <button id="shop-1">Lidl</button>
+            <button id="shop-2">Tesco Express</button>
+            <button id="shop-3">Poundland</button>
+            <button id="shop-4">Sainsburys Local</button>
+            <button id="shop-5">Kong Store</button>
+            <button id="shop-6">Ding Sing Oriental Supermarket</button>
         </div>
     </div>
 
@@ -100,6 +100,61 @@
     });
 // -----------------------------------------------------------------------------------------------------------------
 
+
+// ----------------------------------------------------------------------------------------------------------- Shops
+    document.getElementById('shop-1').addEventListener('click', () => {
+      new Marker([51.456929096188624, -2.5914475793790164])
+        .addTo(map)
+        .bindPopup('Lidl')
+        .openPopup();
+        map.flyTo([51.456929096188624, -2.5914475793790164], 19)
+
+    });
+
+    document.getElementById('shop-2').addEventListener('click', () => {
+      new Marker([51.45717969489191, -2.591296947649071])
+        .addTo(map)
+        .bindPopup('Tesco Express')
+        .openPopup();
+        map.flyTo([51.45717969489191, -2.591296947649071], 19)
+
+    });
+
+    document.getElementById('shop-3').addEventListener('click', () => {
+      new Marker([51.45712391516576, -2.5891173072403677])
+        .addTo(map)
+        .bindPopup('Poundland')
+        .openPopup();
+        
+        map.flyTo([51.45712391516576, -2.5891173072403677], 19)
+
+    });
+    document.getElementById('shop-4').addEventListener('click', () => {
+      new Marker([51.45734035809524, -2.5909214906383182])
+        .addTo(map)
+        .bindPopup('Sainsburys Local')
+        .openPopup();
+        map.flyTo([51.45734035809524, -2.5909214906383182], 19)
+
+    });
+
+    document.getElementById('shop-5').addEventListener('click', () => {
+      new Marker([51.45673942603155, -2.5901600934774813])
+        .addTo(map)
+        .bindPopup('Kong Store')
+        .openPopup();
+        map.flyTo([51.45673942603155, -2.5901600934774813], 19)
+    });
+
+    document.getElementById('shop-6').addEventListener('click', () => {
+      new Marker([51.45657175453882, -2.5928101935310357])
+        .addTo(map)
+        .bindPopup('Ding Sing Oriental Supermarket')
+        .openPopup();
+        map.flyTo([51.45657175453882, -2.5928101935310357], 19)
+
+    });
+// -----------------------------------------------------------------------------------------------------------------
     </script>
 </body>
 </html>
