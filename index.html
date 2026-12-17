@@ -25,6 +25,11 @@
             <button id="Restaurants-4">Café Amore</button>
             <button id="Restaurants-5">Popeyes Louisiana Chicken</button>
             <button id="Restaurants-6">Subway</button>
+            <button id="Restaurants-7">Cosy Club</button>
+            <button id="Restaurants-8">Nutmeg Indian street kitchen</button>
+            <button id="Restaurants-9">The Flat Iron</button>
+            <button id="Restaurants-10">Ray's Pizzaria</button>
+            <button id="Restaurants-11">PINTO Thai Street Food</button>
         </div>
     </div>
 
@@ -37,7 +42,11 @@
             <button id="shop-4">Sainsburys Local</button>
             <button id="shop-5">Kong Store</button>
             <button id="shop-6">Ding Sing Oriental Supermarket</button>
-            <button id="maps">Maps</button>
+            <button id="shop-7">Londis</button>
+            <button id="shop-8">Best-One</button>
+            <button id="shop-9">Langyu Convience Store</button>
+            <button id="shop-10">168 Oriental</button>
+            <button id="shop-11">Kalahari Moon</button>
         </div>
     </div>
   
@@ -109,8 +118,53 @@
         .bindPopup('Subway')
         .openPopup();
         map.flyTo([51.456577277404094, -2.5912940970280376], 19)
+    });
+
+    document.getElementById('Restaurants-7').addEventListener('click', () => {
+      new Marker([51.45423873051387, -2.595113542530872])
+        .addTo(map)
+        .bindPopup('Cosy Club')
+        .openPopup();
+        map.flyTo([51.45423873051387, -2.595113542530872], 19)
 
     });
+  
+    document.getElementById('Restaurants-8').addEventListener('click', () => {
+      new Marker([51.45364461807181, -2.598107973053454])
+        .addTo(map)
+        .bindPopup('Nutmeg Indian street kitchen')
+        .openPopup();
+        map.flyTo([51.45364461807181, -2.598107973053454], 19)
+
+    });
+
+    document.getElementById('Restaurants-9').addEventListener('click', () => {
+      new Marker([51.45404196164394, -2.5951900741350147])
+        .addTo(map)
+        .bindPopup('The Flat Iron')
+        .openPopup();
+        map.flyTo([51.45404196164394, -2.5951900741350147], 19)
+
+    });
+
+    document.getElementById('Restaurants-10').addEventListener('click', () => {
+      new Marker([51.45649482107799, -2.5933805309647284])
+        .addTo(map)
+        .bindPopup('Rays Pizzaria')
+        .openPopup();
+        map.flyTo([51.45649482107799, -2.5933805309647284], 19)
+
+    });
+
+    document.getElementById('Restaurants-11').addEventListener('click', () => {
+      new Marker([51.45653356368987, -2.5942564178486847])
+        .addTo(map)
+        .bindPopup('PINTO Thai Street Food')
+        .openPopup();
+        map.flyTo([51.45653356368987, -2.5942564178486847], 19)
+
+    });
+
 // -----------------------------------------------------------------------------------------------------------------
 
 
@@ -167,14 +221,58 @@
         map.flyTo([51.45657175453882, -2.5928101935310357], 19)
 
     });
-  
 
+    document.getElementById('shop-7').addEventListener('click', () => {
+      new Marker([51.45689900715758, -2.5941562619389575])
+        .addTo(map)
+        .bindPopup('Londis')
+        .openPopup();
+        map.flyTo([51.45689900715758, -2.5941562619389575], 19)
+
+    });
+
+    document.getElementById('shop-8').addEventListener('click', () => {
+      new Marker([51.45325371850813, -2.5933271906301565])
+        .addTo(map)
+        .bindPopup('Best-One')
+        .openPopup();
+        map.flyTo([51.45325371850813, -2.5933271906301565], 19)
+
+    });
+
+
+    document.getElementById('shop-9').addEventListener('click', () => {
+      new Marker([51.453471547321776, -2.5958222071432795])
+        .addTo(map)
+        .bindPopup('Langyu Convience Store')
+        .openPopup();
+        map.flyTo([51.453471547321776, -2.5958222071432795], 19)
+
+    });
+
+    document.getElementById('shop-10').addEventListener('click', () => {
+      new Marker([51.456503062339095, -2.5943878460854544])
+        .addTo(map)
+        .bindPopup('168 Oriental')
+        .openPopup();
+        map.flyTo([51.456503062339095, -2.5943878460854544], 19)
+
+    });
+
+    document.getElementById('shop-11').addEventListener('click', () => {
+      new Marker([51.45399109036369, -2.5931303621544033])
+        .addTo(map)
+        .bindPopup('Kalahari Moon')
+        .openPopup();
+        map.flyTo([51.45399109036369, -2.5931303621544033], 19)
+
+    });
 // -----------------------------------------------------------------------------------------------------------------
     document.getElementById('home').addEventListener('click', () => {
       map.flyTo([51.45638945046293, -2.593209439620236], 19)
     });
 
-// ---------------------------------------------------------------------------------------------------------- Vendong Machine
+// ---------------------------------------------------------------------------------------------------------- Vending Machine
     document.getElementById('vending-1').addEventListener('click', () => {
       new Marker([51.45632435131778, -2.5931633879222264])
         .addTo(map)
