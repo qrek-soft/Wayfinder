@@ -16,6 +16,21 @@ https://www.google.com/maps/dir//Popeyes+Louisiana+Chicken,+Unit+2,+New+Broadmea
 Subway
 https://www.google.com/maps/dir//Subway,+Unit+Fc05,+Gallery,+Unit+39,+Food+Court,+Bristol+BS1+3XE/@51.4571941,-2.5915817,17.25z/data=!3m1!5s0x48718e776d4f19ff:0x12687d05d6e56233!4m8!4m7!1m0!1m5!1m1!1s0x48718e773deb5dd9:0x5ca6075a0b911832!2m2!1d-2.589588!2d51.4565572?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D
 
+Cosy Club
+https://www.google.com/maps/dir//Cosy+Club,+31+Corn+St,+Bristol+BS1+1HT/@51.4548954,-2.5934311,16z/data=!4m9!4m8!1m0!1m5!1m1!1s0x48718e78057f13f7:0x58e95838fcb963db!2m2!1d-2.5951222!2d51.4542454!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
+
+Nutmeg
+https://www.google.com/maps/dir//Nutmeg+Indian+street+kitchen,+23+St+Augustine's+Parade,+Bristol+BS1+4UL/@51.4548254,-2.5946176,15.5z/data=!3m1!5s0x48718e77c7752b43:0x85cf78d1f1273fd9!4m9!4m8!1m0!1m5!1m1!1s0x48718d3748b9a789:0xbffafdd58aa2e111!2m2!1d-2.5981324!2d51.4536523!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
+
+The Flat Iron
+https://www.google.com/maps/dir//Flat+Iron+Bristol,+30+Clare+St,+Bristol+BS1+1YH/@51.4548254,-2.5946176,15.5z/data=!3m1!5s0x48718e77c7752b43:0x85cf78d1f1273fd9!4m9!4m8!1m0!1m5!1m1!1s0x48718faea4f02b09:0x39f7e807efc73701!2m2!1d-2.5951806!2d51.4540445!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
+
+Ray's Pizzaria
+https://www.google.com/maps/dir//Ray's+Pizzeria,+22+Nelson+St,+Bristol+BS1+2LE/@51.4565577,-2.5947543,17.5z/data=!3m1!5s0x48718e77c7752b43:0x85cf78d1f1273fd9!4m9!4m8!1m0!1m5!1m1!1s0x48718e77a39caa4d:0xb34a1aba29c09ac9!2m2!1d-2.5934079!2d51.4564655!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
+
+PINTO thai
+https://www.google.com/maps/dir//PINTO+Thai+Street+Food,+2nd+floor,+Little+Chinatown,+Nelson+St,+Bristol+BS1+2BJ/@51.4565577,-2.5947543,17.5z/data=!3m1!5s0x48718e77c7752b43:0x85cf78d1f1273fd9!4m9!4m8!1m0!1m5!1m1!1s0x48718f27d01edba7:0xbdfb5ec85b8b66e0!2m2!1d-2.5942503!2d51.4565354!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
+
 Lidl
 https://www.google.com/maps/dir//Lidl,+Union+St,+Bristol+BS1+2DS/@51.4571941,-2.5915817,17.25z/data=!3m2!4b1!5s0x48718e776d4f19ff:0x12687d05d6e56233!4m8!4m7!1m0!1m5!1m1!1s0x48718ff0fc9a58fb:0x13afa231a16a3f2f!2m2!1d-2.59136!2d51.45695?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D
 
@@ -33,3 +48,18 @@ https://www.google.com/maps/dir//Kong+Store,+BG6+The+Galleries,+25+Union+Gallery
 
 Ding Sing Oriental Supermarket
 https://www.google.com/maps/dir//Ding+Sing+Oriental+Supermarket,+2-+of,+4+Fairfax+St,+Bristol/@51.45639,-2.5936259,19z/data=!3m1!5s0x48718e776d4f19ff:0x12687d05d6e56233!4m9!4m8!1m0!1m5!1m1!1s0x48718e770c41ff05:0xd9d6b54f09a224a6!2m2!1d-2.5927064!2d51.4565254!3e4?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D
+
+Lodis
+https://www.google.com/maps/dir//Londis,+Broadmead,+Bristol+BS1+2PY/@51.4562371,-2.5937547,18.25z/data=!3m1!4b1!4m9!4m8!1m0!1m5!1m1!1s0x48718f00475cf9ad:0xc5b78b02a96c2197!2m2!1d-2.5941843!2d51.4569357!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
+
+Best-One
+https://www.google.com/maps/dir//Best-one,+6-7,+Bridge+House,+Bristol+BS1+1QB/@51.4534119,-2.5936675,19.75z/data=!4m9!4m8!1m0!1m5!1m1!1s0x48718f21e1d89daf:0xcef097427f33b9d!2m2!1d-2.593302!2d51.453246!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
+
+Langyu
+https://www.google.com/maps/dir//Langyu+convenience+store,+13-21+Baldwin+St,+Bristol+BS1+1NA/@51.4545791,-2.597146,18.25z/data=!4m9!4m8!1m0!1m5!1m1!1s0x48718d617586dc07:0x2734520c31794289!2m2!1d-2.5958329!2d51.4534741!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
+
+168 Oriental
+https://www.google.com/maps/dir//168+Oriental,+Nelson+St,+Bristol+BS1+2BJ/@51.4563883,-2.5943409,18.75z/data=!3m1!5s0x48718e77c7752b43:0x85cf78d1f1273fd9!4m9!4m8!1m0!1m5!1m1!1s0x48718ffaa06a651d:0x6a3d2f9c05488c39!2m2!1d-2.5944022!2d51.4565028!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
+
+Kalahari Moon
+https://www.google.com/maps/dir//Kalahari+Moon,+St+Nicholas+Market,+88-91+Covered+Market,+St+Nicholas+St,+Bristol+BS1+1JQ/@51.4557773,-2.5941973,17.25z/data=!3m1!5s0x48718e77c7752b43:0x85cf78d1f1273fd9!4m9!4m8!1m0!1m5!1m1!1s0x48718e7828885bc1:0x1c27b4fafb7cdf92!2m2!1d-2.5931428!2d51.4539923!3e4?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D
