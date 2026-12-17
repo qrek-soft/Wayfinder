@@ -38,10 +38,23 @@ div#content {
   display: block;
 }
 
+button {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+}
+
+button:hover {
+  background-color: #a0a0a0;
+  color: white;
+}
+
 
 .dropdown-content a:hover {background-color: #a0a0a0;}
 
 .dropdown:hover .dropdown-content {display: block;}
 
-
 .dropdown:hover .dropbtn {background-color: #a0a0a0;}
+
