@@ -70,8 +70,19 @@ p1 {
   color: rgb(0, 0, 0);
 }
 
+p2 {
+  position: absolute;
+  top:35px;
+  left: 600px;
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+}
 
-
+#directions-container button {
+  position: fixed;
+  top: 81px;
+  left: 1010px;
+}
 
 .dropdown-content a:hover {background-color: #a0a0a0;}
 
