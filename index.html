@@ -19,9 +19,9 @@
     <div class="dropdown">
     <button class="dropbtn">Restaurants</button>
         <div class="dropdown-content">
-            <button id="Restaurants-1">富华面 FuHua Takeaway Noodle Bar</button>
-            <button id="Restaurants-2">Sweetheart Bakery</button>
-            <button id="Restaurants-3">美味餐厅 MeiMei Restaurant</button>
+            <button id="Restaurants-1">富华面 FuHua Takeaway Noodle Bar (Restaurant)</button>
+            <button id="Restaurants-2">Sweetheart Bakery (Restaurant)</button>
+            <button id="Restaurants-3">美味餐厅 MeiMei Restaurant </button>
             <button id="Restaurants-4">Café Amore</button>
             <button id="Restaurants-5">Popeyes Louisiana Chicken</button>
             <button id="Restaurants-6">Subway</button>
@@ -58,6 +58,43 @@
             <button id="vending-3">Vending Machine Toilets</button>
         </div>
     </div>
+
+    <p1 style="font-family: 'Courier New', Courier, monospace; color: white;">Select a location on the menu to show information.</p1>
+
+    <div1 class="dropdown">
+    <select id="dropdown" class="dropdown">
+        <option value="1">富华面 FuHua Takeaway Noodle Bar (Restaurant)</option>
+        <option value="2">Sweetheart Bakery (Restaurant)</option>
+        <option value="3">美味餐厅 MeiMei Restaurant (Restaurant)</option>
+        <option value="4">Café Amore (Restaurant)</option>
+        <option value="5">Popeyes Louisiana Chicken (Restaurant)</option>
+        <option value="6">Subway (Restaurant)</option>
+        <option value="7">Cosy Club (Restaurant)</option>
+        <option value="8">Nutmeg Indian street kitchen (Restaurant)</option>
+        <option value="9">The Flat Iron (Restaurant)</option>
+        <option value="10">Ray's Pizzaria (Restaurant)</option>
+        <option value="11">PINTO Thai Street Food (Restaurant)</option>
+        <option value="12">Lidl (Shop)</option>
+        <option value="13">Tesco Express (Shop)</option>
+        <option value="14">Poundland (Shop)</option>
+        <option value="15">Sainsburys Local (Shop)</option>
+        <option value="16">Kong Store (Shop)</option>
+        <option value="17">Ding Sing Oriental Supermarket (Shop)</option>
+        <option value="18">Londis (Shop)</option>
+        <option value="19">Best-One (Shop)</option>
+        <option value="20">Langyu Convience Store (Shop)</option>
+        <option value="21">168 Oriental (Shop)</option>
+        <option value="22">Kalahari Moon (Shop)</option>
+        <option value="23">Vending Machine F4</option>
+        <option value="24">Vending Machine F3</option>
+        <option value="25">Vending Machine Toilets</option>
+    </select>
+    </div1>
+
+    <button id="get_directions">Get Directions</button>
+    <script src=""></script>
+
+
   
     <div id="map" style="height: 100%"></div>
     <script type="module">
@@ -71,7 +108,7 @@
     document.getElementById('Restaurants-1').addEventListener('click', () => {
       new Marker([51.45649480410024, -2.5930740207194214])
         .addTo(map)
-        .bindPopup('富华面 FuHua Takeaway Noodle Bar')
+        .bindPopup('富华面 FuHua Takeaway Noodle Bar (Restaurant)')
         .openPopup();
         map.flyTo([51.45649480410024, -2.5930740207194214], 19)
 
@@ -80,7 +117,7 @@
     document.getElementById('Restaurants-2').addEventListener('click', () => {
       new Marker([51.45649304789636, -2.592672811754076])
         .addTo(map)
-        .bindPopup('Sweetheart Bakery')
+        .bindPopup('Sweetheart Bakery (Restaurant)')
         .openPopup();
         map.flyTo([51.45649304789636, -2.592672811754076], 19)
 
@@ -89,7 +126,7 @@
     document.getElementById('Restaurants-3').addEventListener('click', () => {
       new Marker([51.45644406998815, -2.5925962524556265])
         .addTo(map)
-        .bindPopup('美味餐厅 MeiMei Restaurant')
+        .bindPopup('美味餐厅 MeiMei Restaurant (Restaurant)')
         .openPopup();
         
         map.flyTo([51.45644406998815, -2.5925962524556265], 19)
@@ -98,7 +135,7 @@
     document.getElementById('Restaurants-4').addEventListener('click', () => {
       new Marker([51.45679285215499, -2.5920283968919837])
         .addTo(map)
-        .bindPopup('Café Amore')
+        .bindPopup('Café Amore (Restaurant)')
         .openPopup();
         map.flyTo([51.45679285215499, -2.5920283968919837], 19)
 
@@ -107,7 +144,7 @@
     document.getElementById('Restaurants-5').addEventListener('click', () => {
       new Marker([51.457201415519144, -2.591677375467079])
         .addTo(map)
-        .bindPopup('Popeyes Louisiana Chicken')
+        .bindPopup('Popeyes Louisiana Chicken (Restaurant)')
         .openPopup();
         map.flyTo([51.457201415519144, -2.591677375467079], 19)
     });
@@ -115,7 +152,7 @@
     document.getElementById('Restaurants-6').addEventListener('click', () => {
       new Marker([51.456577277404094, -2.5912940970280376])
         .addTo(map)
-        .bindPopup('Subway')
+        .bindPopup('Subway (Restaurant)')
         .openPopup();
         map.flyTo([51.456577277404094, -2.5912940970280376], 19)
     });
@@ -123,7 +160,7 @@
     document.getElementById('Restaurants-7').addEventListener('click', () => {
       new Marker([51.45423873051387, -2.595113542530872])
         .addTo(map)
-        .bindPopup('Cosy Club')
+        .bindPopup('Cosy Club (Restaurant)')
         .openPopup();
         map.flyTo([51.45423873051387, -2.595113542530872], 19)
 
@@ -132,7 +169,7 @@
     document.getElementById('Restaurants-8').addEventListener('click', () => {
       new Marker([51.45364461807181, -2.598107973053454])
         .addTo(map)
-        .bindPopup('Nutmeg Indian street kitchen')
+        .bindPopup('Nutmeg Indian street kitchen (Restaurant)')
         .openPopup();
         map.flyTo([51.45364461807181, -2.598107973053454], 19)
 
@@ -141,7 +178,7 @@
     document.getElementById('Restaurants-9').addEventListener('click', () => {
       new Marker([51.45404196164394, -2.5951900741350147])
         .addTo(map)
-        .bindPopup('The Flat Iron')
+        .bindPopup('The Flat Iron (Restaurant)')
         .openPopup();
         map.flyTo([51.45404196164394, -2.5951900741350147], 19)
 
@@ -150,7 +187,7 @@
     document.getElementById('Restaurants-10').addEventListener('click', () => {
       new Marker([51.45649482107799, -2.5933805309647284])
         .addTo(map)
-        .bindPopup('Rays Pizzaria')
+        .bindPopup('Rays Pizzaria (Restaurant)')
         .openPopup();
         map.flyTo([51.45649482107799, -2.5933805309647284], 19)
 
@@ -159,7 +196,7 @@
     document.getElementById('Restaurants-11').addEventListener('click', () => {
       new Marker([51.45653356368987, -2.5942564178486847])
         .addTo(map)
-        .bindPopup('PINTO Thai Street Food')
+        .bindPopup('PINTO Thai Street Food (Restaurant)')
         .openPopup();
         map.flyTo([51.45653356368987, -2.5942564178486847], 19)
 
@@ -172,7 +209,7 @@
     document.getElementById('shop-1').addEventListener('click', () => {
       new Marker([51.456929096188624, -2.5914475793790164])
         .addTo(map)
-        .bindPopup('Lidl')
+        .bindPopup('Lidl (Shop)')
         .openPopup();
         map.flyTo([51.456929096188624, -2.5914475793790164], 19)
 
@@ -181,7 +218,7 @@
     document.getElementById('shop-2').addEventListener('click', () => {
       new Marker([51.45717969489191, -2.591296947649071])
         .addTo(map)
-        .bindPopup('Tesco Express')
+        .bindPopup('Tesco Express (Shop)')
         .openPopup();
         map.flyTo([51.45717969489191, -2.591296947649071], 19)
 
@@ -190,7 +227,7 @@
     document.getElementById('shop-3').addEventListener('click', () => {
       new Marker([51.45712391516576, -2.5891173072403677])
         .addTo(map)
-        .bindPopup('Poundland')
+        .bindPopup('Poundland (Shop)')
         .openPopup();
         
         map.flyTo([51.45712391516576, -2.5891173072403677], 19)
@@ -199,7 +236,7 @@
     document.getElementById('shop-4').addEventListener('click', () => {
       new Marker([51.45734035809524, -2.5909214906383182])
         .addTo(map)
-        .bindPopup('Sainsburys Local')
+        .bindPopup('Sainsburys Local (Shop)')
         .openPopup();
         map.flyTo([51.45734035809524, -2.5909214906383182], 19)
 
@@ -208,7 +245,7 @@
     document.getElementById('shop-5').addEventListener('click', () => {
       new Marker([51.45673942603155, -2.5901600934774813])
         .addTo(map)
-        .bindPopup('Kong Store')
+        .bindPopup('Kong Store (Shop)')
         .openPopup();
         map.flyTo([51.45673942603155, -2.5901600934774813], 19)
     });
@@ -216,7 +253,7 @@
     document.getElementById('shop-6').addEventListener('click', () => {
       new Marker([51.45657175453882, -2.5928101935310357])
         .addTo(map)
-        .bindPopup('Ding Sing Oriental Supermarket')
+        .bindPopup('Ding Sing Oriental Supermarket (Shop)')
         .openPopup();
         map.flyTo([51.45657175453882, -2.5928101935310357], 19)
 
@@ -225,7 +262,7 @@
     document.getElementById('shop-7').addEventListener('click', () => {
       new Marker([51.45689900715758, -2.5941562619389575])
         .addTo(map)
-        .bindPopup('Londis')
+        .bindPopup('Londis (Shop)')
         .openPopup();
         map.flyTo([51.45689900715758, -2.5941562619389575], 19)
 
@@ -234,7 +271,7 @@
     document.getElementById('shop-8').addEventListener('click', () => {
       new Marker([51.45325371850813, -2.5933271906301565])
         .addTo(map)
-        .bindPopup('Best-One')
+        .bindPopup('Best-One (Shop)')
         .openPopup();
         map.flyTo([51.45325371850813, -2.5933271906301565], 19)
 
@@ -244,7 +281,7 @@
     document.getElementById('shop-9').addEventListener('click', () => {
       new Marker([51.453471547321776, -2.5958222071432795])
         .addTo(map)
-        .bindPopup('Langyu Convience Store')
+        .bindPopup('Langyu Convience Store (Shop)')
         .openPopup();
         map.flyTo([51.453471547321776, -2.5958222071432795], 19)
 
@@ -253,7 +290,7 @@
     document.getElementById('shop-10').addEventListener('click', () => {
       new Marker([51.456503062339095, -2.5943878460854544])
         .addTo(map)
-        .bindPopup('168 Oriental')
+        .bindPopup('168 Oriental (Shop)')
         .openPopup();
         map.flyTo([51.456503062339095, -2.5943878460854544], 19)
 
@@ -262,7 +299,7 @@
     document.getElementById('shop-11').addEventListener('click', () => {
       new Marker([51.45399109036369, -2.5931303621544033])
         .addTo(map)
-        .bindPopup('Kalahari Moon')
+        .bindPopup('Kalahari Moon (Shop)')
         .openPopup();
         map.flyTo([51.45399109036369, -2.5931303621544033], 19)
 
