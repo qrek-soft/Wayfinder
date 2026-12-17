@@ -10,7 +10,6 @@ document.getElementById('get_directions').addEventListener('click', () => {
     else if (dropdown.value === "4") {
     window.location.href = "https://www.google.com/maps/dir//Caf%C3%A9+Amore,+14+Nelson+St,+Bristol+BS1+2LE/@51.4558228,-2.5933891,17.25z/data=!4m9!4m8!1m0!1m5!1m1!1s0x48718e770f90ee05:0x5aa06edda42c03c0!2m2!1d-2.5920384!2d51.4567694!3e2?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D";
     }
-    // -------------
     else if (dropdown.value === "5") {
     window.location.href = "https://www.google.com/maps/dir//Popeyes+Louisiana+Chicken,+Unit+2,+New+Broadmead,+Union+St,+Bristol+BS1+2DL/@51.4571055,-2.591969,20z/data=!3m1!5s0x48718e776d4f19ff:0x12687d05d6e56233!4m8!4m7!1m0!1m5!1m1!1s0x48718f9b15da5199:0xb541e0c1f2c77606!2m2!1d-2.5916659!2d51.4571703?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D";
     }
