@@ -93,6 +93,206 @@
     <button id="get_directions" type="button">Get Directions</button>
   </div>
 
+  <div id="information-panel" style="background-color: gray;" >
+    <h2 id="information-title" style="font-family: 'Courier New', Courier, monospace; color: white;">Information Panel</h2>
+    <p id="information-text" style="font-family: 'Courier New', Courier, monospace; color: white;"> See Information about the selected location here.</p>
+    <p id="place-slected" style="font-family: 'Courier New', Courier, monospace; color: white;">Place Selected:</p>
+    <p id="opening-times" style="font-family: 'Courier New', Courier, monospace; color: white;">Opening Times:</p>
+    <p id="rating" style="font-family: 'Courier New', Courier, monospace; color: white;">Rating:</p>
+    <p id="place-description" style="font-family: 'Courier New', Courier, monospace; color: white;">Place Description:</p>
+  </div>
+
+
+  <script>
+    const dropdown = document.getElementById("dropdown");
+    const infoTitle = document.getElementById("information-title");
+    const infoText = document.getElementById("information-text");
+    const openingTimes = document.getElementById("opening-times");
+    const rating = document.getElementById("rating");
+    const placeSelected = document.getElementById("place-slected");
+    const placeDescription = document.getElementById("place-description");
+
+    dropdown.addEventListener("change", function() {
+        const selectedValue = dropdown.value;
+        let info = "";
+        let openingTimeInfo = "";
+        let ratingInfo = "";
+        let placeSelectedInfo = "";
+        let placeDescriptionInfo = "";
+
+        switch (selectedValue) {
+            case "1":
+                info = "富华面 FuHua Takeaway Noodle Bar (Restaurant)";
+                openingTimeInfo = "Opening Times: 11:30am–10:30pm all week apart from Wednesday which is closed.";
+                ratingInfo = "Rating: 4.2/5";
+                placeSelectedInfo = "Place Selected: 富华面 FuHua Takeaway Noodle Bar";
+                placeDescriptionInfo = "Place Description: authentic and delicious Chinese and Hong Kong noodles. They also highlight the quick service, reasonable prices, and accommodating staff";
+                break;
+            case "2":
+                info = "Sweetheart Bakery (Restaurant)";
+                openingTimeInfo = "Opening Times: Wednesday, 9am–3 pm, 9am - 9pm all other days";
+                ratingInfo = "Rating: 4.4/5";
+                placeSelectedInfo = "Place Selected: Sweetheart Bakery";
+                placeDescriptionInfo = "Place Description: No description available.";
+                break;
+            case "3":
+                info = "美味餐厅 MeiMei Restaurant (Restaurant)";
+                openingTimeInfo = "Opening Times: Thursday, 11 am–3:30 pm, 11 am–9:30 pm all other days";
+                ratingInfo = "Rating: 4.5/5";
+                placeSelectedInfo = "Place Selected: 美味餐厅 MeiMei Restaurant";
+                placeDescriptionInfo = "Place Description: authentic Cantonese food, including roast duck, dim sum, and clay pot dishes, with many noting the generous portions";
+                break;
+            case "4":
+                info = "Café Amore (Restaurant)";
+                openingTimeInfo = "Opening Times: Saturday, 7 am–6 pm, Sunday, 9 am–5 pm, 7 am - 5 pm all other days";
+                ratingInfo = "Rating: 4.4/5";
+                placeSelectedInfo = "Place Selected: Café Amore";
+                placeDescriptionInfo = "Place Description: No description available.";
+                break;
+            case "5":
+                info = "Popeyes Louisiana Chicken (Restaurant)";
+                openingTimeInfo = "Opening Times: 10:30 am - 12 am all week";
+                ratingInfo = "Rating: 4.5/5";
+                placeSelectedInfo = "Place Selected: Popeyes Louisiana Chicken";
+                placeDescriptionInfo = "Place Description: friendly, welcoming staff and the clean, comfortable dining environment.";
+                break;
+            case "6":
+                info = "Subway (Restaurant)";
+                openingTimeInfo = "Opening Times: Sunday, 10am–5pm, 9am-6pm all other days";
+                ratingInfo = "Rating: 3.5/5";
+                placeSelectedInfo = "Place Selected: Subway";
+                placeDescriptionInfo = "Place Description: No description available.";
+                break;
+            case "7":
+                info = "Cosy Club (Restaurant)";
+                openingTimeInfo = "Opening Times: Thursday to Saturday 9 am - 12 am, all other days 9 am to 11pm";
+                ratingInfo = "Rating: 4.4/5";
+                placeSelectedInfo = "Place Selected: Cosy Club";
+                placeDescriptionInfo = "Place Description: Grand, airy, split-level restaurant with potted palms, chandeliers & an international, all-day menu.";
+                break;
+            case "8":
+                info = "Nutmeg Indian street kitchen (Restaurant)";
+                openingTimeInfo = "Opening Times: Sunday, 12–9:30 pm, Monday, 5–10 pm, Tuesday, 5–10 pm, all other days 12-10pm";
+                ratingInfo = "Rating: 4.8/5";
+                placeSelectedInfo = "Place Selected: Nutmeg Indian street kitchen";
+                placeDescriptionInfo = "Place Description: this restaurant offers delicious, authentic Indian street food with unique dishes and flavorful cocktails, highlighting the lamb shank, butter chicken, and momos.";
+                break;
+            case "9":
+                info = "The Flat Iron (Restaurant)";
+                openingTimeInfo = "Opening Times: Friday + Saturday, 12–11 pm, 12 - 10pm all other days";
+                ratingInfo = "Rating: 4.8/5";
+                placeSelectedInfo = "Place Selected: The Flat Iron";
+                placeDescriptionInfo = "Place Description: offers delicious, perfectly cooked steaks and exceptional sides like the crispy bone marrow mash and truffle mac and cheese..";
+                break;
+            case "10":
+                info = "Ray's Pizzaria (Restaurant)";
+                openingTimeInfo = "Opening Times: n/a";
+                ratingInfo = "Rating: n/a";
+                placeSelectedInfo = "Place Selected: Ray's Pizzaria";
+                placeDescriptionInfo = "Place Description: No description available.";
+                break;
+            case "11":
+                info = "PINTO Thai Street Food (Restaurant)";
+                openingTimeInfo = "Opening Times: authentic Thai food, with many praising the flavorful curries, pad Thai, and mango sticky rice.";
+                ratingInfo = "Rating: 4.6/5";
+                placeSelectedInfo = "Place Selected: PINTO Thai Street Food";
+                placeDescriptionInfo = "Place Description: authentic Thai food, with many praising the flavorful curries, pad Thai, and mango sticky rice.";
+                break;
+            case "12":
+                info = "Lidl (Shop)";
+                openingTimeInfo = "Opening Times: Sunday 11 am–5 pm, 7 am to 10 pm all other days";
+                ratingInfo = "Rating: 4.0/5";
+                placeSelectedInfo = "Place Selected: Lidl";
+                placeDescriptionInfo = "Place Description: offers a wide variety of products, including a good bakery section, at great prices, and the staff are helpful.";
+                break;
+            case "13":
+                info = "Tesco Express (Shop)";
+                openingTimeInfo = "Opening Times: Sunday, 11 am–5 pm, 6 am–11 pm all other days";
+                ratingInfo = "Rating: 3.6";
+                placeSelectedInfo = "Place Selected: Tesco Express";
+                placeDescriptionInfo = "Place Description: No description available.";
+                break;
+            case "14":
+                info = "Poundland (Shop)";
+                openingTimeInfo = "Opening Times: Sunday, 11 am–5 pm, 9 am–6 pm all other days";
+                ratingInfo = "Rating: 4.3/5";
+                placeSelectedInfo = "Place Selected: Poundland";
+                placeDescriptionInfo = "Place Description: Discount retail chain selling groceries, toiletries, cleaning products & more.";
+                break;
+            case "15":
+                info = "Sainsburys Local (Shop)";
+                openingTimeInfo = "Opening Times: n/a";
+                ratingInfo = "Rating: n/a";
+                placeSelectedInfo = "Place Selected: Sainsburys Local";
+                placeDescriptionInfo = "Place Description: no description available.";
+                break;
+            case "16":
+                info = "Kong Store (Shop)";
+                openingTimeInfo = "Opening Times: Sunday, 11 am–5 pm, 12–6pm all other days";
+                ratingInfo = "Rating: 5/5";
+                placeSelectedInfo = "Place Selected: Kong Store";
+                placeDescriptionInfo = "Place Description: No description available.";
+                break;
+            case "17":
+                info = "Ding Sing Oriental Supermarket (Shop)";
+                openingTimeInfo = "Opening Times: 11 am–7:30 pm all days";
+                ratingInfo = "Rating: 4.3/5";
+                placeSelectedInfo = "Place Selected: Ding Sing Oriental Supermarket";
+                placeDescriptionInfo = "Place Description: No description available.";
+                break;
+            case "18":
+                info = "Londis (Shop)";
+                openingTimeInfo = "Opening Times: 7am to 12am all week";
+                ratingInfo = "Rating: 3.1/5";
+                placeSelectedInfo = "Place Selected: Londis";
+                placeDescriptionInfo = "Place Description: Convenience store chain featuring discounted, store-brand groceries, plus off-licence items & household goods.";
+                break;
+            case "19":
+                info = "Best-One (Shop)";
+                openingTimeInfo = "Opening Times: Thursday, 7am–12am, Friday, 7am–12am, Saturday, 7:30am–12am, Sunday, 7:30am–12am, Monday, 7am–12am Tuesday, 7am–12am Wednesday, 7am–12am";
+                ratingInfo = "Rating: 2.7/5";
+                placeSelectedInfo = "Place Selected: Best-One";
+                placeDescriptionInfo = "Place Description: Convenience store chain selling groceries with its own label, plus alcohol, coffee & newspapers, often open 24/7.";
+                break;
+            case "20":
+                info = "Langyu Convience Store (Shop)";
+                openingTimeInfo = "Opening Times: 11 am–10 pm all week";
+                ratingInfo = "Rating: 4.6/5";
+                placeSelectedInfo = "Place Selected: Langyu Convience Store";
+                placeDescriptionInfo = "Place Description: No description available.";
+                break;
+            case "21":
+                info = "168 Oriental (Shop)";
+                openingTimeInfo = "Opening Times: 10 am–9 pm all week";
+                ratingInfo = "Rating: 4.2/5";
+                placeSelectedInfo = "Place Selected: 168 Oriental";
+                placeDescriptionInfo = "Place Description: store offers a superb selection of oriental groceries, fruits, and vegetables, with shelves that are always well-stocked.";
+                break;
+            case "22":
+                info = "Kalahari Moon (Shop)";
+                openingTimeInfo = "Opening Times: Sunday closed, 	9:30 am–5 pm all other days";
+                ratingInfo = "Rating: 4.8/5";
+                placeSelectedInfo = "Place Selected: Kalahari Moon";
+                placeDescriptionInfo = "Place Description: No description available.";
+                break;
+
+            default:
+                info = "See Information about the selected location here.";
+                openingTimeInfo = "";
+                ratingInfo = "";
+                placeSelectedInfo = "";
+                placeDescriptionInfo = "";
+        }
+
+        infoTitle.textContent = info;
+        openingTimes.textContent = openingTimeInfo;
+        rating.textContent = ratingInfo;
+        placeSelected.textContent = placeSelectedInfo;
+        placeDescription.textContent = placeDescriptionInfo;
+    });
+  </script>
+
+
   <script src="directions.js"></script>
 
     <div id="map" style="height: 100%"></div>
