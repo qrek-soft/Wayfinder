@@ -51,6 +51,25 @@ button:hover {
   color: white;
 }
 
+select {
+  position: fixed;
+  left: 150px;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+}
+
+p1 {
+  position: fixed;
+  top: 55px;
+  left: 600px;
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+}
+
+
 
 .dropdown-content a:hover {background-color: #a0a0a0;}
 
